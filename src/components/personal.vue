@@ -24,7 +24,7 @@
 
            
         </p>
-        <button>Buy Your Package!!</button>
+        <button @click="goToForm">Buy Your Package!!</button>
 
       </div>
       <div class="plans">
@@ -38,7 +38,7 @@
     </div>
     <div class="form">
         <h1>Your One Step ahead, Add Your Info Now!</h1>
-        <form @submit.prevent="submit">
+        <form @submit.prevent="submit" id="contact-form">
     <v-text-field
       v-model="name.value.value"
       :counter="10"
@@ -98,7 +98,10 @@ const images = [
   
 ]
 
-
+const goToForm = () => {
+  const el = document.getElementById('contact-form')
+  el.scrollIntoView({ behavior: 'smooth' })
+}
   const { handleSubmit, handleReset } = useForm({
     validationSchema: {
       name (value) {
