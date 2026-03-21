@@ -12,8 +12,8 @@
     <li class="dropdown">
       <router-link to="/about">About</router-link>
       <ul class="dropdown-menu">
-        <li><router-link to="/story">Our Story</router-link></li>
-        <li><router-link to="/story">Why FitCamp</router-link></li>
+        <li><router-link to="/about">Our Story</router-link></li>
+        <li><router-link to="/about">Why FitCamp</router-link></li>
       </ul>
     </li>
 
